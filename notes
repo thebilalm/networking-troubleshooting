@@ -8,6 +8,6 @@ show ip arp vrf VRF_CORP ip
 
 
 
-I checked the Trion IT firewall logs and found IKE traffic between the tunnel peers in both directions. Most of it was allowed, though one attempt from Trion on Nov 21 went toward the Internet zone and hit DENY-ALL. The latest matching entry I found was Nov 22. I’ve asked for the time of a recent attempt so I can check whether the same thing is happening now.
+Toby reset the session on the firewall. Can you retry SSH to 10.61.0.1 from the same host? If it still fails, please send me the time and time zone of the attempt so I can check the logs.
 
 
