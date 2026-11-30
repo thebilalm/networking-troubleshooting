@@ -8,6 +8,6 @@ show ip arp vrf VRF_CORP ip
 
 
 
-Toby reset the session on the firewall. Can you retry SSH to 10.61.0.1 from the same host? If it still fails, please send me the time and time zone of the attempt so I can check the logs.
+I support network infrastructure for the Trion FPU project. Please provision a T1 account to access INTOTM and a T1SO account to manage network equipment within the INTOTM Cloud. I need this access to verify OT VPN tunnel status in Check Point Manager and troubleshoot remote connectivity. Toby Harvey can provide an account template if needed.
 
 
