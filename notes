@@ -8,9 +8,6 @@ show ip arp vrf VRF_CORP ip
 
 
 
-Morning Sachin, any update on whether the remote edge installed 10.81.171.64/29 in VPN 1? Maria confirmed OT access is still down and sent the tunnel peer IPs: 10.81.171.68 and 10.54.116.102.
+I found IKE hits between both peers in both directions. Most were allowed, but one Trion-side attempt on Nov 21 went toward the Internet zone and hit DENY-ALL. The latest match I see is from Nov 22. Can you share the timestamp and time zone of a recent tunnel attempt so I can check it against the firewall logs?
 
-No update from Sachin yet. I’m following up with him and checking the firewall logs now that I have both peer IPs. Do you have a timestamp for a recent tunnel attempt?
-
-((addr.src in 10.81.171.68) and (addr.dst in 10.54.116.102)) or ((addr.src in 10.54.116.102) and (addr.dst in 10.81.171.68))
 
