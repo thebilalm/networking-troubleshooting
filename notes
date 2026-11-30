@@ -8,6 +8,6 @@ show ip arp vrf VRF_CORP ip
 
 
 
-I support network infrastructure for the Trion FPU project. Please provision a T1 account to access INTOTM and a T1SO account to manage network equipment within the INTOTM Cloud. I need this access to verify OT VPN tunnel status in Check Point Manager and troubleshoot remote connectivity. Toby Harvey can provide an account template if needed.
+I need access to support the Trion FPU network infrastructure. Please provision a T1 account to access INTOTM and a T1SO account to manage and troubleshoot network equipment within the INTOTM Cloud. Toby Harvey’s account can be used as a reference for the appropriate permissions.
 
 
