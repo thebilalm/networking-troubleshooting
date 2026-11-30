@@ -8,6 +8,6 @@ show ip arp vrf VRF_CORP ip
 
 
 
-I need access to support the Trion FPU network infrastructure. Please provision a T1 account to access INTOTM and a T1SO account to manage and troubleshoot network equipment within the INTOTM Cloud. Toby Harvey’s account can be used as a reference for the appropriate permissions.
+Toby Harvey provided pa_harvto5_t1 and pa_harvto5_t1so as references for the permissions needed to support the Trion FPU network.
 
 
