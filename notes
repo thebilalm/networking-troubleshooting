@@ -5,5 +5,7 @@ ping vrf VRF_CORP ip source Vlan
 show ip arp vrf VRF_CORP ip
 show ip arp vrf VRF_CORP ip
 
+I’ve updated the OT Network Relivening section in the shared document. The steps are grouped by cabinet, with CER first and MEB second. Maria, could you confirm the MEB UPS startup requirements and whether we need an OT Network TAP verification step?
+
 
 
