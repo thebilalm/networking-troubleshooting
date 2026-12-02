@@ -7,6 +7,5 @@ show ip arp vrf VRF_CORP ip
 
 
 
-
-391 is registered on the controller. I can see 393 on the switch as site-survey-AP, but there’s no join record for it on our WLC. Can the site team check whether it’s still in site-survey mode or configured to join a different controller?
+391 is registered on the WLC. I checked with Toby about 393. The switch still sees it as site-survey-AP, and Toby suspects it may be trying to join a different controller. He recommends a factory reset using the physical reset button. When the site team can get to it, can they let me know once it’s been reset? I’ll check the WLC to see if it joins.
 
