@@ -8,10 +8,5 @@ show ip arp vrf VRF_CORP ip
 
 
 
-Brief summary
-Unable to sign in to Delinea Secret Server
-
-Detailed description
-When I try to sign in with my Woodside account, I get the message “No account matches your SAML login.” I need access to retrieve device credentials for the Trion FPU network. Could you check my account and help me get access?
-
+391 is registered on the controller. I can see 393 on the switch as site-survey-AP, but there’s no join record for it on our WLC. Can the site team check whether it’s still in site-survey mode or configured to join a different controller?
 
