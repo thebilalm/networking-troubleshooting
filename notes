@@ -8,6 +8,10 @@ show ip arp vrf VRF_CORP ip
 
 
 
-Toby Harvey provided pa_harvto5_t1 and pa_harvto5_t1so as references for the permissions needed to support the Trion FPU network.
+Brief summary
+Unable to sign in to Delinea Secret Server
+
+Detailed description
+When I try to sign in with my Woodside account, I get the message “No account matches your SAML login.” I need access to retrieve device credentials for the Trion FPU network. Could you check my account and help me get access?
 
 
