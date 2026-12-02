@@ -7,12 +7,9 @@ show ip arp vrf VRF_CORP ip
 
 
 
-Network General — Justification
-I need view access to retrieve network device credentials for Trion FPU support and troubleshooting.
+I confirmed JTWAP-754391 is registered on the WLC. The factory reset request is for JTWAP-754393. Please let me know once it’s been reset so I can check whether it joins.
 
-Network Security — Justification
-I need view access to retrieve network security device credentials for Trion FPU support and troubleshooting.
+Several outdoor APs are already registered. I’ve attached the Join Statistics screenshot for the site team to use when checking the outdoor units showing down.
 
-Comments
-Toby Harvey confirmed the two View roles to request. The Service Desk directed me to submit this through Saviynt under incident INC0611794.
-
+Thanks,
+Bilal
