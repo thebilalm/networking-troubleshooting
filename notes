@@ -7,5 +7,12 @@ show ip arp vrf VRF_CORP ip
 
 
 
-391 is registered on the WLC. I checked with Toby about 393. The switch still sees it as site-survey-AP, and Toby suspects it may be trying to join a different controller. He recommends a factory reset using the physical reset button. When the site team can get to it, can they let me know once it’s been reset? I’ll check the WLC to see if it joins.
+Network General — Justification
+I need view access to retrieve network device credentials for Trion FPU support and troubleshooting.
+
+Network Security — Justification
+I need view access to retrieve network security device credentials for Trion FPU support and troubleshooting.
+
+Comments
+Toby Harvey confirmed the two View roles to request. The Service Desk directed me to submit this through Saviynt under incident INC0611794.
 
