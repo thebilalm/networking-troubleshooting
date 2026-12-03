@@ -7,97 +7,70 @@ show ip arp vrf VRF_CORP ip
 
 
 
-QUESTION 1
-Answer: No
-Additional Notes:
-The initiative is focused on network infrastructure. Procurement of new business applications is outside the current scope.
+Context & Decision:
+The TMB network infrastructure will follow Woodside's existing network architecture standards and Standard Operating Environment (SOE).
 
-QUESTION 2
-Answer: No
-Additional Notes:
-No custom software development is identified within the scope of this initiative.
+Consequences:
+Maintains consistency with existing Woodside infrastructure and operational support processes.
 
-QUESTION 3
-Answer: No
-Additional Notes:
-The proposed design is intended to align with Woodside network standards and the Standard Operating Environment (SOE).
+Review Comments:
+Leave blank.
 
-QUESTION 4
-Answer: No
-Additional Notes:
-The initiative extends existing enterprise network capabilities to a new facility.
+Status:
+Proposed
+---
+Context & Decision:
+The IT network infrastructure will be designed for high availability and redundancy in accordance with the ISA.
 
-QUESTION 5
-Answer: Yes
-Additional Notes:
-Delivery requires coordination across multiple digital infrastructure and technical service teams.
+Consequences:
+Supports business continuity and minimizes service interruptions.
 
-QUESTION 6
-Answer: Unsure
-Additional Notes:
-No alternative initiative is identified in the ISA. Confirm alignment with the existing strategic roadmap.
+Review Comments:
+Leave blank.
 
-QUESTION 7
-Answer: No
-Additional Notes:
-The initiative supports the establishment of a temporary facility and does not identify significant organizational change.
+Status:
+Proposed
+----
 
-QUESTION 8
-Answer: Unsure
-Additional Notes:
-Confirm the classification of supported services with the relevant project and OT stakeholders.
+Context & Decision:
+The solution will maintain appropriate separation between IT and OT environments in accordance with Woodside security requirements.
 
-QUESTION 9
-Answer: No
-Additional Notes:
-The proposed solution is based on existing enterprise network technology and standards.
+Consequences:
+Supports network security and separation of business and operational technology services.
 
-QUESTION 10
-Answer: No
-Additional Notes:
-No new reporting, analytics or data aggregation requirements are identified in the ISA.
+Review Comments:
+Leave blank.
 
-QUESTION 11
-Answer: Unsure
-Additional Notes:
-Confirm whether the proposed connectivity requirements constitute new enterprise system integrations under the AIA criteria.
+Status:
+Proposed
+----
 
-QUESTION 12
-Answer: No
-Additional Notes:
-No AI capabilities or external AI services are identified within the scope.
+RISK
 
-QUESTION 13
-Answer: Yes
-Additional Notes:
-The initiative requires deployment of new network infrastructure as defined in the ISA. Supporting architecture diagrams are included in the ISA and are subject to update.
+Risk Name & Description:
+Equipment availability and readiness by the building move-in date.
 
-QUESTION 14
-Answer: Yes
-Additional Notes:
-External party access requirements are identified within the initiative scope. Access arrangements are subject to applicable Woodside security requirements.
+Impact Assessment:
+Delays in equipment procurement, delivery or configuration may affect infrastructure readiness and the planned building move-in schedule.
 
-QUESTION 15
-Answer: Unsure
-Additional Notes:
-No specific licence-to-operate implications are identified in the ISA. Confirm with the relevant project stakeholders.
+Risk Level:
+Medium - provisional.
 
-QUESTION 16
-Answer: Unsure
-Additional Notes:
-Confirm compliance with existing cybersecurity guardrails and whether any formal exceptions are required.
+Mitigation Plan:
+Coordinate procurement, delivery, configuration and installation activities with the relevant project teams and vendors. Monitor progress against the project schedule.
 
-QUESTION 17
-Answer: Unsure
-Additional Notes:
-The design is intended to follow Woodside architecture and network standards. Final compliance is subject to architecture review.
+--
+Risk Name & Description:
+ISP service availability and potential bandwidth limitations.
 
-QUESTION 18
-Answer: Unsure
-Additional Notes:
-Confirm the proposed hardware and software lifecycle status against the approved product blueprint and vendor support information.
+Impact Assessment:
+Delays in service provisioning or insufficient bandwidth may affect network service readiness and business operations.
 
+Risk Level:
+Medium - provisional.
 
+Mitigation Plan:
+Confirm service availability, bandwidth requirements and delivery timelines with the service provider and relevant project stakeholders.
 
 
 
