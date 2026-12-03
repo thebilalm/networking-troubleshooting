@@ -8,12 +8,11 @@ show ip arp vrf VRF_CORP ip
 
 Hi team,
 
-The table in my previous email was incomplete. Both ports below are labeled 101860-JTWAP-765017.
+The ETV switch connected to Trion IT core port Twe1/0/11 is advertising 10.81.166.9 as its management IP. We’re unable to manage it remotely at that address.
 
-* 101860-JTNSW-791020A, port Tw1/0/3 — AP Ethernet MAC 940d.4bfb.bb7c
-* 101860-JTNSW-765006, port Gi2/1 — AP Ethernet MAC 2416.1bf7.ddac (temporarily named 101860-JTWAP-7xxxxx on the WLC)
+Please update the switch management IP to 10.81.164.67. We identified it as the next available address in the management range. Please also verify the equipment tag and correct the hostname. CDP currently shows 10860-JTNSW-750011, and the expected name is 101860-JTNSW-750011 if the tag matches.
 
-Could you confirm the physical equipment tag for each AP so I can update the WLC names?
+Please let me know once it’s updated so I can verify remote access.
 
 Thanks,
 Bilal
