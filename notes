@@ -6,7 +6,98 @@ show ip arp vrf VRF_CORP ip
 show ip arp vrf VRF_CORP ip
 
 
-This initiative is part of the Louisiana LNG Capital Project digital work scope to define the requirements for the design, engineering, testing, installation and commissioning of digital infrastructure for the Temporary Mobilization Building (TMB), supporting business operations, personnel mobilization and training.
+
+QUESTION 1
+Answer: No
+Additional Notes:
+The initiative is focused on network infrastructure. Procurement of new business applications is outside the current scope.
+
+QUESTION 2
+Answer: No
+Additional Notes:
+No custom software development is identified within the scope of this initiative.
+
+QUESTION 3
+Answer: No
+Additional Notes:
+The proposed design is intended to align with Woodside network standards and the Standard Operating Environment (SOE).
+
+QUESTION 4
+Answer: No
+Additional Notes:
+The initiative extends existing enterprise network capabilities to a new facility.
+
+QUESTION 5
+Answer: Yes
+Additional Notes:
+Delivery requires coordination across multiple digital infrastructure and technical service teams.
+
+QUESTION 6
+Answer: Unsure
+Additional Notes:
+No alternative initiative is identified in the ISA. Confirm alignment with the existing strategic roadmap.
+
+QUESTION 7
+Answer: No
+Additional Notes:
+The initiative supports the establishment of a temporary facility and does not identify significant organizational change.
+
+QUESTION 8
+Answer: Unsure
+Additional Notes:
+Confirm the classification of supported services with the relevant project and OT stakeholders.
+
+QUESTION 9
+Answer: No
+Additional Notes:
+The proposed solution is based on existing enterprise network technology and standards.
+
+QUESTION 10
+Answer: No
+Additional Notes:
+No new reporting, analytics or data aggregation requirements are identified in the ISA.
+
+QUESTION 11
+Answer: Unsure
+Additional Notes:
+Confirm whether the proposed connectivity requirements constitute new enterprise system integrations under the AIA criteria.
+
+QUESTION 12
+Answer: No
+Additional Notes:
+No AI capabilities or external AI services are identified within the scope.
+
+QUESTION 13
+Answer: Yes
+Additional Notes:
+The initiative requires deployment of new network infrastructure as defined in the ISA. Supporting architecture diagrams are included in the ISA and are subject to update.
+
+QUESTION 14
+Answer: Yes
+Additional Notes:
+External party access requirements are identified within the initiative scope. Access arrangements are subject to applicable Woodside security requirements.
+
+QUESTION 15
+Answer: Unsure
+Additional Notes:
+No specific licence-to-operate implications are identified in the ISA. Confirm with the relevant project stakeholders.
+
+QUESTION 16
+Answer: Unsure
+Additional Notes:
+Confirm compliance with existing cybersecurity guardrails and whether any formal exceptions are required.
+
+QUESTION 17
+Answer: Unsure
+Additional Notes:
+The design is intended to follow Woodside architecture and network standards. Final compliance is subject to architecture review.
+
+QUESTION 18
+Answer: Unsure
+Additional Notes:
+Confirm the proposed hardware and software lifecycle status against the approved product blueprint and vendor support information.
+
+
 
 
 
