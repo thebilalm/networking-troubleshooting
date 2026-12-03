@@ -5,7 +5,14 @@ ping vrf VRF_CORP ip source Vlan
 show ip arp vrf VRF_CORP ip
 show ip arp vrf VRF_CORP ip
 
-I’ve updated the OT Network Relivening section in the shared document. The steps are grouped by cabinet, with CER first and MEB second. Maria, could you confirm the MEB UPS startup requirements and whether we need an OT Network TAP verification step?
 
+Hi team,
+
+I found two switch ports with the same AP description, 101860-JTWAP-765017. Each port has a different AP connected.
+
+I temporarily named the AP ending in DDAC 101860-JTWAP-7xxxxx on the WLC. Could you check the physical equipment labels and confirm which tag belongs to each MAC? I’ll update the WLC names once confirmed.
+
+Thanks,
+Bilal
 
 
