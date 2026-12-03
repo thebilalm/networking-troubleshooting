@@ -8,11 +8,12 @@ show ip arp vrf VRF_CORP ip
 
 Hi team,
 
-The ETV switch connected to Trion IT core port Twe1/0/11 is advertising 10.81.166.9 as its management IP. We’re unable to manage it remotely at that address.
+We found two items to correct on the ETV switch connected to Trion IT core port Twe1/0/11.
 
-Please update the switch management IP to 10.81.164.67. We identified it as the next available address in the management range. Please also verify the equipment tag and correct the hostname. CDP currently shows 10860-JTNSW-750011, and the expected name is 101860-JTNSW-750011 if the tag matches.
+1. Management IP. The switch advertises 10.81.166.9, and we can’t access it remotely at that address. Please update it to 10.81.164.67.
+2. Hostname. CDP shows 10860-JTNSW-750011. Please verify the equipment tag and update the hostname to 101860-JTNSW-750011 if the tag matches.
 
-Please let me know once it’s updated so I can verify remote access.
+Please let me know once the changes are complete so I can verify remote access.
 
 Thanks,
 Bilal
