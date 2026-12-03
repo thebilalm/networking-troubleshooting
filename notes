@@ -8,9 +8,12 @@ show ip arp vrf VRF_CORP ip
 
 Hi team,
 
-I found two switch ports with the same AP description, 101860-JTWAP-765017. Each port has a different AP connected.
+The table in my previous email was incomplete. Both ports below are labeled 101860-JTWAP-765017.
 
-I temporarily named the AP ending in DDAC 101860-JTWAP-7xxxxx on the WLC. Could you check the physical equipment labels and confirm which tag belongs to each MAC? I’ll update the WLC names once confirmed.
+* 101860-JTNSW-791020A, port Tw1/0/3 — AP Ethernet MAC 940d.4bfb.bb7c
+* 101860-JTNSW-765006, port Gi2/1 — AP Ethernet MAC 2416.1bf7.ddac (temporarily named 101860-JTWAP-7xxxxx on the WLC)
+
+Could you confirm the physical equipment tag for each AP so I can update the WLC names?
 
 Thanks,
 Bilal
