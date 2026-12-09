@@ -1,0 +1,106 @@
+
+# Trion – Weekly Activity Report
+
+**Week:** December 7–11, 2026
+**Reporting Period:** Monday–Wednesday (December 7–9)
+**Status:** In Progress
+
+## 1. WLC and Wireless Access Points
+
+- Monitoring WLC and AP operational status.
+- Tracking AP registration and connectivity.
+- Observed an increase in registered APs from approximately 52 to 60.
+- Reviewing newly joined APs and configuration requirements.
+- Tracking Mexico (MX) country code and AP policy assignments.
+- Reviewing AP primary controller assignments.
+- Investigating WLC management connectivity through different IP addresses.
+
+## 2. Routers and Switches
+
+- Monitoring Trion router and switch infrastructure.
+- Tracking newly deployed network switches.
+- Reviewing network configuration and documentation requirements.
+- Tracking equipment certification and handover.
+- Reviewing post-handover configuration requirements:
+  - SNMP
+  - TACACS
+  - Spanning Tree
+  - VLAN configuration
+  - Network management and monitoring
+
+## 3. Azure Local VM – Firewall Connectivity
+
+- Reviewing Azure Local VM connectivity requirements.
+- Reviewing existing firewall policies and routing.
+- Tracking Surendra's firewall connectivity request.
+- Monitoring change request approval status.
+- Tracking implementation and connectivity validation.
+
+## 4. Honeywell Forge CHC – AWS Connectivity
+
+- Reviewing firewall and routing requirements.
+- Investigating SD-WAN route advertisement requirements.
+- Reviewing missing prefixes in the SD-WAN outbound prefix list.
+- Coordinating troubleshooting activities with Toby.
+- Tracking end-to-end connectivity validation.
+
+## 5. AIA and ISA
+
+- Reviewed AIA and ISA processes with Hussein on Monday.
+- Working on the AIA draft and submission requirements.
+- Reviewing ServiceNow change management procedures.
+- Reviewing technical, security and operational approval requirements.
+
+## 6. OT Firewall and PCN Access
+
+- Completed both required compliance training courses.
+- Attached proof of training completion to the access request.
+- Coordinated OT access requirements with Maria.
+- Requested T1 and T1SO account access.
+- Addressed the question regarding PCN-only access.
+- Tracking account provisioning and access validation.
+
+## 7. Voice Network – SBC and CME
+
+- Reviewing SBC connectivity requirements.
+- Tracking switch port and labeling requirements.
+- Reviewing existing CME connectivity.
+- Tracking future voice network cutover requirements.
+
+## 8. Ongoing Monitoring and Coordination
+
+- Monitoring Trion network infrastructure.
+- Tracking outstanding network connectivity requests.
+- Tracking firewall changes and approvals.
+- Monitoring AP and switch deployment progress.
+- Tracking equipment handover and configuration readiness.
+- Coordinating with relevant technical and project teams.
+
+## Outstanding Activities
+
+| Activity | Status |
+|---|---|
+| WLC and AP monitoring | Ongoing |
+| Router and switch monitoring | Ongoing |
+| New AP configuration | Tracking |
+| Switch deployment and handover | Tracking |
+| Azure Local VM connectivity | Tracking approval |
+| Honeywell Forge CHC connectivity | Tracking validation |
+| AIA submission | In Progress |
+| OT compliance training | Completed |
+| T1 and T1SO access | Tracking |
+| SBC/CME connectivity | Tracking |
+
+## Thursday – December 10
+
+- To be updated.
+
+## Friday – December 11
+
+- To be updated.
+
+## Weekly Meeting Summary
+
+- To be finalized before Friday's weekly meeting.
+
+
