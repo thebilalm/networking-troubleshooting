@@ -6,75 +6,12 @@ show ip arp vrf VRF_CORP ip
 show ip arp vrf VRF_CORP ip
 
 
+Trion FPU Azure Local VM connectivity — SCTASK2911725 / RITM1043921
 
-Context & Decision:
-The TMB network infrastructure will follow Woodside's existing network architecture standards and Standard Operating Environment (SOE).
+Ankit reported that VMs on the Trion FPU Azure Local cluster couldn’t connect to two Microsoft endpoints. The attached request asks the SWG firewall to allow outbound TCP/443 from 10.81.167.0/24 to the specified Azure Arc gateway and login.microsoftonline.com.
 
-Consequences:
-Maintains consistency with existing Woodside infrastructure and operational support processes.
+The firewall change template shows a proposed update to an existing outbound rule: add 10.81.167.0/24 while retaining the existing source. That rule shows destination IP any and lists applications and services, so the template alone doesn’t establish whether the SWG policy allows both requested FQDNs. Confirm with Toby whether the existing rule change covers the full request or whether the SWG needs a separate update.
 
-Review Comments:
-Leave blank.
-
-Status:
-Proposed
----
-Context & Decision:
-The IT network infrastructure will be designed for high availability and redundancy in accordance with the ISA.
-
-Consequences:
-Supports business continuity and minimizes service interruptions.
-
-Review Comments:
-Leave blank.
-
-Status:
-Proposed
-----
-
-Context & Decision:
-The solution will maintain appropriate separation between IT and OT environments in accordance with Woodside security requirements.
-
-Consequences:
-Supports network security and separation of business and operational technology services.
-
-Review Comments:
-Leave blank.
-
-Status:
-Proposed
-----
-
-RISK
-
-Risk Name & Description:
-Equipment availability and readiness by the building move-in date.
-
-Impact Assessment:
-Delays in equipment procurement, delivery or configuration may affect infrastructure readiness and the planned building move-in schedule.
-
-Risk Level:
-Medium - provisional.
-
-Mitigation Plan:
-Coordinate procurement, delivery, configuration and installation activities with the relevant project teams and vendors. Monitor progress against the project schedule.
-
---
-Risk Name & Description:
-ISP service availability and potential bandwidth limitations.
-
-Impact Assessment:
-Delays in service provisioning or insufficient bandwidth may affect network service readiness and business operations.
-
-Risk Level:
-Medium - provisional.
-
-Mitigation Plan:
-Confirm service availability, bandwidth requirements and delivery timelines with the service provider and relevant project stakeholders.
-
-
-Resubmitting RITM1040262 with only Trion PCN selected, per Martin Chu. I need T1 and T1SO access to INTOTM to support the Trion FPU network. Both training completion screenshots are attached.
-
-Thanks, Martin. I submitted the new request, [new RITM number], with only Trion PCN selected and Remote Access set to Yes. Both training completion screenshots are attached to the new request.
+Toby owns the task and said the change needs approval first. After approval and implementation, validate HTTPS connectivity to both endpoints from an affected VM and update Surendra in Teams.
 
 
