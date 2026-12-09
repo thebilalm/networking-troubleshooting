@@ -6,12 +6,4 @@ show ip arp vrf VRF_CORP ip
 show ip arp vrf VRF_CORP ip
 
 
-Trion FPU Azure Local VM connectivity — SCTASK2911725 / RITM1043921
-
-Ankit reported that VMs on the Trion FPU Azure Local cluster couldn’t connect to two Microsoft endpoints. The attached request asks the SWG firewall to allow outbound TCP/443 from 10.81.167.0/24 to the specified Azure Arc gateway and login.microsoftonline.com.
-
-The firewall change template shows a proposed update to an existing outbound rule: add 10.81.167.0/24 while retaining the existing source. That rule shows destination IP any and lists applications and services, so the template alone doesn’t establish whether the SWG policy allows both requested FQDNs. Confirm with Toby whether the existing rule change covers the full request or whether the SWG needs a separate update.
-
-Toby owns the task and said the change needs approval first. After approval and implementation, validate HTTPS connectivity to both endpoints from an affected VM and update Surendra in Teams.
-
 
