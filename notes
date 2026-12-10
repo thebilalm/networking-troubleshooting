@@ -6,7 +6,18 @@ show ip arp vrf VRF_CORP ip
 show ip arp vrf VRF_CORP ip
 
 
-mentioned SBC1 wasn’t reachable. I checked the core switch and found the SBC1 GE4/1 port was on VLAN 1. I’ve updated it to VLAN 606, and the link is up and learning the MAC address on the correct VLAN now. Could you check if SBC1 is reachable from your end?
+Hi Suro,
+
+Thanks for the update. I rechecked all nine APs. Eight are now registered and responding to pings from the WLC.
+
+* 750119, 750182, 752017, and 754392 are all registered and reachable.
+* 760014 is registered and returned 5/5 pings at 10.81.172.120 after the cable was reseated.
+* 765042 is registered and reachable at 10.81.172.132. Both CDP and the WLC show this as its current IP.
+* 776014 and 776025 are both registered and returned 5/5 pings after the switch ports were changed to access VLAN 110.
+* 765047 remains down on the WLC and returned 0/5 pings at 10.81.172.85. Port Gi1/9 on 101860-JTNSW-765506 is up at 10 Mb/s, and its output drop counter has increased since the previous check. Please let me know what you find when the onsite cabling inspection is complete.
+
+Thanks,
+Bilal
 
 
 
