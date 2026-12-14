@@ -7,6 +7,8 @@ show ip arp vrf VRF_CORP ip
 
 
 
-I checked the DHCP pools on the Trion core switch. Option 160 isn’t configured. The IT_VOICE pool (10.81.161.0/24) has Option 150 pointing to 10.81.171.82 and 10.81.171.86. Are you looking for Option 160 on that subnet or another voice VLAN?
+I checked the DHCP configuration on the Trion core switch. We currently have Option 150 configured for the IT_VOICE subnet, but I don’t see Option 160.
+
+I’ve attached the current DHCP configuration. Do you need Option 160 configured as well? If so, can you confirm the required settings?
 
 
