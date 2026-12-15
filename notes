@@ -11,4 +11,4 @@ I checked the DHCP configuration on the Trion core switch. We currently have Opt
 
 I’ve attached the current DHCP configuration. Do you need Option 160 configured as well? If so, can you confirm the required settings?
 
-
+((addr.dst in 10.75.133.175) or (addr.dst in 10.76.133.175)) and (port.dst eq 1812)
