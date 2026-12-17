@@ -9,4 +9,4 @@ show ip arp vrf VRF_CORP ip
 
 I checked the Trion firewall logs after your retest. Both VMs are hitting DENY-ALL on TCP 443 to 13.107.228.23. The firewall identifies that traffic as Windows Defender, and there’s no outbound rule permitting that flow from the server subnet.
 
-Can you check the FlexNet log to confirm which URL the download tried to reach? If it needs direct internet access, please send the required destinations so we can raise a firewall change for them.
+Can you check the FlexNet log and send me the URL it’s trying to download from? If it needs direct internet access from those VMs, we can use that URL to work out what needs to be allowed. Is there also a full installer you can download separately and copy to the servers?
