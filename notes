@@ -7,8 +7,4 @@ show ip arp vrf VRF_CORP ip
 
 
 
-I checked the DHCP configuration on the Trion core switch. We currently have Option 150 configured for the IT_VOICE subnet, but I don’t see Option 160.
-
-I’ve attached the current DHCP configuration. Do you need Option 160 configured as well? If so, can you confirm the required settings?
-
-((addr.dst in 10.75.133.175) or (addr.dst in 10.76.133.175)) and (port.dst eq 1812)
+Morning Rakesh, I can see 443 traffic from the subnet on the Trion firewall. Can you send me the source VM IP and the IPs those two URLs resolve to from that VM? Let me know when you retry so I can check the exact sessions.
