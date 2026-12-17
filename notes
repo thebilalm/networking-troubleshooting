@@ -7,6 +7,5 @@ show ip arp vrf VRF_CORP ip
 
 
 
-I checked the Trion firewall logs after your retest. Both VMs are hitting DENY-ALL on TCP 443 to 13.107.228.23. The firewall identifies that traffic as Windows Defender, and there’s no outbound rule permitting that flow from the server subnet.
+During the Dec. 17 Defender retest around 9:21 a.m. Houston time, the Trion IT firewall logged TCP 443 traffic from 10.81.167.11 and 10.81.167.13 to 13.107.228.23 as windows-defender-atp-endpoint. The sessions hit DENY-ALL with action reset-both. The TRIPEMS11 analyzer report also shows all four EDR cloud connectivity tests failed with error 12030. Please review the required Defender destinations and confirm the firewall change scope.
 
-Can you check the FlexNet log and send me the exact URL it tried to download from? If it shows a destination IP too, please send that so I can match it in the Trion firewall logs.
