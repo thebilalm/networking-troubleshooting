@@ -7,4 +7,4 @@ show ip arp vrf VRF_CORP ip
 
 
 
-Morning Rakesh, I can see 443 traffic from the subnet on the Trion firewall. Can you send me the source VM IP and the IPs those two URLs resolve to from that VM? Let me know when you retry so I can check the exact sessions.
+Got it. I’m only seeing the earlier pings in the Trion firewall logs so far. Can you retry the download and let me know which VM you’re on and what error you get? I’ll check for the 443 session while you try.
