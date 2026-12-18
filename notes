@@ -8,4 +8,4 @@ show ip arp vrf VRF_CORP ip
 
 
 
-((addr.src in 10.81.174.135) and (addr.dst in 10.81.175.85)) or ((addr.src in 10.81.175.85) and (addr.dst in 10.81.174.135))
+
