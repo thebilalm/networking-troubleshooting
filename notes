@@ -7,5 +7,5 @@ show ip arp vrf VRF_CORP ip
 
 
 
-Thanks, Tan. I can reach SmartPTT at 10.81.174.135 from its VLAN 842 gateway. All five pings passed. I’m checking the path from the AudioCodes SBC now. Can you confirm whether 10.81.164.14 is the IP the SBC uses for SIP to SmartPTT?
+(addr.src in 10.81.174.129) and (addr.dst in 10.81.175.85)
 
