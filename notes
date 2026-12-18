@@ -17,4 +17,8 @@ Hi Tracy, here’s my Trion update for Dec 14–18.
 * I followed up with Azlie on the streaming TVs. He’s coordinating the SnapTV server upgrade with the vendor. VLAN 810 remains dedicated to ETV, and the separate streaming-TV VLAN is still open.
 * I compared the MOTC vendor quotes against the equipment list and confirmed with Toby that both 9350 switches should be configured. I also reviewed Greg’s MOC warehouse drawing. Once Thomas confirms what’s needed for April, I’ll go through the business, security and radio requirements with Hussein.
 
+Hi Tracy,
 
+Sorry I joined late today and missed giving my update. I’ll make sure I’m on time and ready to share my weekly summary at our meetings in the new year.
+
+Here’s what I worked on for Trion this week.
