@@ -8,7 +8,8 @@ show ip arp vrf VRF_CORP ip
 
 Hi Tracy, here’s my Trion update for Dec 14–18.
 
-* I updated the FPU relivening procedure by cabinet, including the IT network and server checks, and checked the DMA switch details for Core A and Core B. I also verified the Marlink port 23 connections on the IT Core and Build Site drawings. The Build Site switch labels still need updating.
+* I updated the FPU relivening procedure by cabinet, including the IT network and server checks, and checked the DMA switch details for Core A and Core B. I updated the Build Site diagram to show both Marlink switches and their port 23 connections to the DMA switches, matching the IT Core Detail diagram. Would you like me to add the Marlink firewalls to the Build Site tab as well?
+
 * For phone provisioning, I added DHCP Option 160 to voice VLAN 300 on Tuesday and verified that Option 150 stayed in place. Kartik confirmed his team will test provisioning. Toby and I also checked the Perth lab phone test and found no matching traffic to SBC1 in the Trion firewall logs.
 * For Tan’s radio testing, I verified VLAN 842 on the core, confirmed SmartPTT was reachable from its gateway, and checked routing both ways between SmartPTT and the SBCs. The firewall blocked the ping from SmartPTT to SBC1. The next step is a live call to check signaling and audio.
 * I investigated the wireless mobility issue with Toby and found the Trion firewall blocking traffic from the remote wireless anchors. We also reviewed the planned move to WGUEST. For January’s fiber and Starlink failover testing, I reviewed the Korean Starlink IP ranges needed for the firewall change.
