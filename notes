@@ -6,6 +6,15 @@ show ip arp vrf VRF_CORP ip
 show ip arp vrf VRF_CORP ip
 
 
+Hi Tracy, here’s my Trion update for Dec 14–18.
 
+* I updated the FPU relivening procedure by cabinet, including the IT network and server checks, and checked the DMA switch details for Core A and Core B. I also verified the Marlink port 23 connections on the IT Core and Build Site drawings. The Build Site switch labels still need updating.
+* For phone provisioning, I added DHCP Option 160 to voice VLAN 300 on Tuesday and verified that Option 150 stayed in place. Kartik confirmed his team will test provisioning. Toby and I also checked the Perth lab phone test and found no matching traffic to SBC1 in the Trion firewall logs.
+* For Tan’s radio testing, I verified VLAN 842 on the core, confirmed SmartPTT was reachable from its gateway, and checked routing both ways between SmartPTT and the SBCs. The firewall blocked the ping from SmartPTT to SBC1. The next step is a live call to check signaling and audio.
+* I investigated the wireless mobility issue with Toby and found the Trion firewall blocking traffic from the remote wireless anchors. We also reviewed the planned move to WGUEST. For January’s fiber and Starlink failover testing, I reviewed the Korean Starlink IP ranges needed for the firewall change.
+* On server connectivity, I confirmed the EMS activation connection on port 1688. Separately, I checked the Defender retest against the firewall logs. Both affected Trion VMs were still being blocked. That issue is open under SCTASK2926470.
+* I verified INTOTM access to both the FPU and FSO Check Point clusters, reviewed the Trion IT firewall rules, and checked the CMDB inventory status. The NetBox check is still pending.
+* I followed up with Azlie on the streaming TVs. He’s coordinating the SnapTV server upgrade with the vendor. VLAN 810 remains dedicated to ETV, and the separate streaming-TV VLAN is still open.
+* I compared the MOTC vendor quotes against the equipment list and confirmed with Toby that both 9350 switches should be configured. I also reviewed Greg’s MOC warehouse drawing. Once Thomas confirms what’s needed for April, I’ll go through the business, security and radio requirements with Hussein.
 
 
