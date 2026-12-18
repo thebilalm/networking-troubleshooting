@@ -7,5 +7,5 @@ show ip arp vrf VRF_CORP ip
 
 
 
-During the Dec. 17 Defender retest around 9:21 a.m. Houston time, the Trion IT firewall logged TCP 443 traffic from 10.81.167.11 and 10.81.167.13 to 13.107.228.23 as windows-defender-atp-endpoint. The sessions hit DENY-ALL with action reset-both. The TRIPEMS11 analyzer report also shows all four EDR cloud connectivity tests failed with error 12030. Please review the required Defender destinations and confirm the firewall change scope.
+Thanks, Tan. I can reach SmartPTT at 10.81.174.135 from its VLAN 842 gateway. All five pings passed. I’m checking the path from the AudioCodes SBC now. Can you confirm whether 10.81.164.14 is the IP the SBC uses for SIP to SmartPTT?
 
