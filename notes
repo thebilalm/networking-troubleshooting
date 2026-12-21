@@ -3,5 +3,39 @@ work notes
 
 
 
-Microsoft Defender EDR cloud connectivity for Trion servers. SCTASK2926470 / RITM1050092. Reference profile: SGP-CUT_THROUGH. Log at session end with default forwarding.
+Field
+
+Text to enter
+
+Short description
+
+Trion IT firewall – Allow Microsoft Defender EDR cloud connectivity
+
+Description
+
+Add a Trion IT firewall rule to allow outbound TCP 443 from 10.81.167.0/24 to the four Defender EDR endpoints in the attached firewall change worksheet. Related records SCTASK2926470 and RITM1050092.
+
+Justification
+
+The Defender analyzer on TRIPEMS11 failed all four EDR cloud connectivity checks. During the retest, the Trion firewall logged Defender traffic from 10.81.167.11 and 10.81.167.13 hitting DENY-ALL. Hosting confirmed access is required for the full server subnet.
+
+Implementation plan
+
+In Panorama, add the Defender EDR security pre-rule in DG-US-TRI-NE-01 using the attached worksheet. Preview and validate the change, then commit and push to the Trion IT firewall pair during the approved window.
+
+Risk and impact analysis
+
+No outage is expected. The new rule is scoped to the Trion server subnet, the specified Defender destinations, and TCP 443. Verify the rule match and check for unexpected traffic after the push.
+
+Backout plan
+
+Disable the new Defender EDR rule in Panorama, commit and push to the Trion IT firewall pair, and verify the rollback in the traffic logs.
+
+Test plan
+
+Have Rakesh rerun the Defender Client Analyzer on TRIPEMS11. Confirm the four EDR connectivity checks pass, traffic hits the new allow rule, and the server checks in to the Defender portal.
+
+Communication plan
+
+Notify Rakesh and the Trion project team before implementation. Share the validation results or rollback status in SCTASK2926470.
   
