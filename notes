@@ -14,7 +14,14 @@ Implement description
 Implement the Trion Defender EDR rule per CHG0113111 during the approved change window. Validate connectivity with Rakesh and record the results in the change.
 
 
+CHG0113111 is submitted and all four CTASKs are in.
 
+Peer Review 1 - CTASK0323621, Ajith B
+Peer Review 2 - CTASK0323626, Azaz Shaikh
+Implement - CTASK0323627, assigned to me
+Cyber Review - CTASK0323628, routed to Cyber Secure by Design
+
+ServiceNow still shows a scheduling conflict for the proposed December window.
 
 
 
