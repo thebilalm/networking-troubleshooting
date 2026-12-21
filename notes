@@ -1,6 +1,24 @@
 
 work notes 
 
+Description for both peer reviews
+
+Please peer review CHG0113111, including the corrected firewall worksheet and the implementation, validation, and rollback plans. Record your findings in the task work notes.
+
+Cyber Review description
+
+Please review the proposed Trion Defender EDR rule in CHG0113111. The rule allows outbound TCP 443 from 10.81.167.0/24 to the four Microsoft Defender endpoints in the attached worksheet. Please review the rule scope, logging, and rollback plan and record your decision in the task work notes.
+
+Implement description
+
+Implement the Trion Defender EDR rule per CHG0113111 during the approved change window. Validate connectivity with Rakesh and record the results in the change.
+
+
+
+
+
+
+
 
 
 Field
