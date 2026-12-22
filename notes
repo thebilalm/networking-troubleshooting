@@ -1,6 +1,14 @@
 
 work notes 
 
+
+
+Hi Toby, can you review the attached Trion Voice firewall rules with me? I confirmed the Trion edge firewall is dropping UDP 5060 from SBC1 (10.81.175.85) to SmartPTT (10.81.174.135).
+
+Kartik, can you update the SmartPTT rows to use .85/32 and add the RTP IPs and port ranges for both sides?
+
+
+
 Description for both peer reviews
 
 Please peer review CHG0113111, including the corrected firewall worksheet and the implementation, validation, and rollback plans. Record your findings in the task work notes.
