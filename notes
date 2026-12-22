@@ -3,7 +3,7 @@ work notes
 
 
 
-Thanks, Tracy. I checked DMA01 and confirmed all three SAT VLANs are present. I’m checking the LEO2 path across both DMA switches and confirming which three ports we can use. I’ll send you the port mapping once I’ve verified it.
+I checked both DMA switches. On DMA02, Gi1/0/2 and Gi1/0/24 both have copper SFPs and show no link. I need site to confirm both ports are free and check for a spare copper SFP for the third SAT port. The trunk VLANs differ from the SAT drawing, so we’ll need Marlink to confirm which VLANs go on each trunk.
 
 
 
