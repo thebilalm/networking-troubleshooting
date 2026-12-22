@@ -3,9 +3,15 @@ work notes
 
 
 
-I checked both DMA switches. On DMA02, Gi1/0/2 has a copper SFP and shows no link. We’ll need to confirm with site that the port is free and see if they have two spare copper SFPs for the other SAT ports.
 
-The trunk VLANs differ from the SAT drawing, so we’ll need Marlink to confirm which VLANs go on each trunk.
+Yes, I checked Gi1/1/1 on both switches. Both links show down. DMA01 allows VLANs 2,951,953, and DMA02 allows 2,953.
+
+Gi1/0/2 on DMA02 is a possible Woodside laptop port for the SAT. It’s in access mode, has a copper SFP, and shows no link. Site just needs to confirm it’s free.
+
+The VLAN question is about Gi1/1/1. The SAT drawing shows VLANs 951,955,953 on both Marlink handoffs. On DMA02, VLAN 955 is on the allow-list for the separate LEO2 port, Gi1/1/4. Can Marlink confirm whether both Gi1/1/1 trunks should carry all three SAT VLANs as drawn?
+
+Thanks,
+Bilal
 
 
 
