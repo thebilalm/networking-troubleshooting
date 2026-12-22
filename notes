@@ -5,7 +5,7 @@ work notes
 
 Hi Toby, can you review the attached Trion Voice firewall rules with me? I confirmed the Trion edge firewall is dropping UDP 5060 from SBC1 (10.81.175.85) to SmartPTT (10.81.174.135).
 
-Kartik, can you update the SmartPTT rows to use .85/32 and add the RTP IPs and port ranges for both sides?
+Kartik, can you update the SmartPTT rows to use 10.81.175.85/32 and add the audio flows for the radio trunk? We need the media IP and UDP port range on both the SBC and SmartPTT sides. Tan’s dispatcher screenshot shows 18700–18748. Can you confirm that’s the range this trunk uses?
 
 
 
