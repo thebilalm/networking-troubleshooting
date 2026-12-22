@@ -4,12 +4,7 @@ work notes
 
 
 
-Yes, I checked Gi1/1/1 on both switches. Both links show down. DMA01 allows VLANs 2,951,953, and DMA02 allows 2,953.
-
-Gi1/0/2 on DMA02 is for the Woodside test laptop. It has a copper SFP and shows no link. Site just needs to confirm it’s free.
-
-The VLAN question is about Gi1/1/1. The SAT drawing shows all three test VLANs on both trunks, and DMA02 currently has VLAN 955 allowed on the separate LEO2 port, Gi1/1/4. Can Marlink confirm whether LEO2 will move to the Gi1/1/1 handoff for the SAT?
-
+Could you also add the source IP or subnet of the jump server you’ll be connecting from to the firewall sheet?
 
 
 
