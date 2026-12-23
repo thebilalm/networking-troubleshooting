@@ -8,7 +8,7 @@ In Panorama device group DG-US-TRI-NE-01, create the custom URL category URL-TRI
 
 Test plan — Add this sentence to the existing test steps:
 
-Confirm the four Defender connectivity checks pass and verify that the test traffic matches SECR-ALLOW-TRI-DEFENDER-EDR and the expected URL category.
+Before implementation, capture the existing Defender deny logs for comparison. After the change, have Rakesh rerun the Defender Client Analyzer on TRIPEMS11. Confirm all four EDR connectivity checks pass, the traffic matches the intended rule and URL category, and the server checks in to the Defender portal.
 
 Risk and impact analysis — Replace the old destination-group wording with this:
 
