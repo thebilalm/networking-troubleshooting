@@ -5,6 +5,17 @@ work notes
 
 
 
+Trion IT firewall – Allow Microsoft Defender EDR cloud connectivity
+
+B6 — Short description
+
+Trion IT firewall – Allow Microsoft Defender EDR cloud connectivity
+
+B10 — Description
+
+Add a Trion IT firewall rule to allow outbound TCP 443 from 10.81.167.0/24 to the four Defender EDR endpoints listed in Flow Details. Related records are SCTASK2926470 and RITM1050092.
+
+
 Action	Object Type	Object Name	Panorama Location	FQDN or Group Members
 Add	FQDN Address	FQDN-DEFENDER-WEU	DG-US-TRI-NE-01	winatp-gw-weu.microsoft.com
 Add	FQDN Address	FQDN-DEFENDER-NEU	DG-US-TRI-NE-01	winatp-gw-neu.microsoft.com
