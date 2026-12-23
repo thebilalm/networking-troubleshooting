@@ -5,8 +5,13 @@ work notes
 
 
 
-
-
+Action	Object Type	Object Name	Panorama Location	FQDN or Group Members
+Add	FQDN Address	FQDN-DEFENDER-WEU	DG-US-TRI-NE-01	winatp-gw-weu.microsoft.com
+Add	FQDN Address	FQDN-DEFENDER-NEU	DG-US-TRI-NE-01	winatp-gw-neu.microsoft.com
+Add	FQDN Address	FQDN-DEFENDER-WEU3	DG-US-TRI-NE-01	winatp-gw-weu3.microsoft.com
+Add	FQDN Address	FQDN-DEFENDER-NEU3	DG-US-TRI-NE-01	winatp-gw-neu3.microsoft.com
+Add	Static Address Group	AG-TRI-DEFENDER-EDR	DG-US-TRI-NE-01	FQDN-DEFENDER-WEU, FQDN-DEFENDER-NEU, FQDN-DEFENDER-WEU3, FQDN-DEFENDER-NEU3
+-------
 What to change in ServiceNow
 
 1. Affected CIs. HOU1PPAN01 is already listed. That’s Panorama. Ajith’s example lists Panorama and the firewalls receiving the policy. For yours, open Panorama → Device Groups → DG-US-TRI-NE-01, check the assigned devices, and add the matching Trion firewall CI records under Affected CIs. If the push targets both HA members, add both. His message shows where to add them, but it doesn’t identify the exact CI records.
@@ -20,7 +25,7 @@ In Panorama device group DG-US-TRI-NE-01, create or reuse the four Defender FQDN
 Risk and impact analysis
 
 No outage is expected. The rule is scoped to the Trion server subnet, TCP 443, and the four Defender destinations. Incorrect destination membership or rule placement could leave Defender connectivity blocked or allow traffic outside the approved scope. Verify the destination group and policy match, then confirm the analyzer results with Rakesh.
-
+-------
 
 Description for both peer reviews
 
