@@ -4,7 +4,7 @@ work notes
 
 
 
-Quick update on the SmartPTT audio ports. Tan shared the radio server settings, which show UDP 18650–18950 on 10.81.174.135. That’s the range to use for the SmartPTT firewall rows.
+Quick update for the SmartPTT tab. Tan shared the radio server settings, which show RTP on UDP 18650–18950 at 10.81.174.135.
 
 
 
