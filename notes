@@ -4,8 +4,22 @@ work notes
 
 
 
-Quick update for the SmartPTT tab. Tan shared the radio server settings, which show RTP on UDP 18650–18950 at 10.81.174.135.
-Got it on the MediaPack, thanks. Is sbctri1.woodside.com.au the name for the SBC pair? If each unit has its own hostname, which one goes with .85 and which goes with .86?
+
+
+
+What to change in ServiceNow
+
+1. Affected CIs. HOU1PPAN01 is already listed. That’s Panorama. Ajith’s example lists Panorama and the firewalls receiving the policy. For yours, open Panorama → Device Groups → DG-US-TRI-NE-01, check the assigned devices, and add the matching Trion firewall CI records under Affected CIs. If the push targets both HA members, add both. His message shows where to add them, but it doesn’t identify the exact CI records.
+2. Requested Items. Use Edit to link the existing RITM1050092 on the parent change. It’s already referenced in your description, and this gives Ajith the actual record link he asked for.
+3. Planning. Once you’ve settled the object names, paste the wording below and reattach the updated workbook.
+
+Implementation plan
+
+In Panorama device group DG-US-TRI-NE-01, create or reuse the four Defender FQDN address objects listed in the attached worksheet and reference them through the destination address group documented there. Add security pre-rule SECR-ALLOW-TRI-DEFENDER-EDR to allow outbound TCP 443 from 10.81.167.0/24 to that group using the Defender application group listed in the worksheet. Preview and validate the change, then commit and push to the Trion firewall targets during the approved window. Verify the rule match in traffic logs and coordinate the Defender analyzer retest with Rakesh.
+
+Risk and impact analysis
+
+No outage is expected. The rule is scoped to the Trion server subnet, TCP 443, and the four Defender destinations. Incorrect destination membership or rule placement could leave Defender connectivity blocked or allow traffic outside the approved scope. Verify the destination group and policy match, then confirm the analyzer results with Rakesh.
 
 
 Description for both peer reviews
