@@ -2,6 +2,23 @@
 work notes 
 
 
+Implementation plan — Replace the old FQDN and address-group steps with this:
+
+In Panorama device group DG-US-TRI-NE-01, create the custom URL category URL-TRI-DEFENDER-EDR using the four entries in the v3 workbook. Add security pre-rule SECR-ALLOW-TRI-DEFENDER-EDR for outbound TCP 443 from 10.81.167.0/24, using APG-DEFENDER-APPS and the custom URL category as rule match criteria. Preview and validate the policy, then commit and push to the Trion IT firewall pair during the approved window. Verify the rule match and have Rakesh rerun the Defender Client Analyzer.
+
+Test plan — Add this sentence to the existing test steps:
+
+Confirm the four Defender connectivity checks pass and verify that the test traffic matches SECR-ALLOW-TRI-DEFENDER-EDR and the expected URL category.
+
+Risk and impact analysis — Replace the old destination-group wording with this:
+
+No outage is expected. The rule is scoped to the Trion server subnet, TCP 443, and the four Defender hostnames in URL-TRI-DEFENDER-EDR. Incorrect URL entries or rule placement could leave Defender connectivity blocked or allow traffic outside the intended scope. Verify the category entries and rule match, then confirm the analyzer results with Rakesh.
+
+
+
+
+
+
 
 
 Add	Custom URL Category (URL List)	URL-TRI-DEFENDER-EDR	DG-US-TRI-NE-01	winatp-gw-weu.microsoft.com/, winatp-gw-neu.microsoft.com/, winatp-gw-weu3.microsoft.com/, winatp-gw-neu3.microsoft.com/
