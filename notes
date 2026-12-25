@@ -2,6 +2,10 @@
 work notes 
 
 
+
+Hi Hussein and Roger, Nitin suggested I reach out to you for approval on CHG0113111, the Trion Defender EDR firewall change. The peer review is recorded, and the updated implementation plan and v3 workbook are on the change record. Could you review it for approval in ServiceNow?
+
+
 Implementation plan — Replace the old FQDN and address-group steps with this:
 
 In Panorama device group DG-US-TRI-NE-01, create the custom URL category URL-TRI-DEFENDER-EDR using the four entries in the v3 workbook. Add security pre-rule SECR-ALLOW-TRI-DEFENDER-EDR for outbound TCP 443 from 10.81.167.0/24, using APG-DEFENDER-APPS and the custom URL category as rule match criteria. Preview and validate the policy, then commit and push to the Trion IT firewall pair during the approved window. Verify the rule match and have Rakesh rerun the Defender Client Analyzer.
