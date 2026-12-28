@@ -4,14 +4,6 @@ work notes
 
 src:10.61.20.36 AND dst:10.61.28.68 AND port:6100
 
-Hi Tracy, here’s my Trion update for Dec 21–23.
-
-* Starlink and VSAT testing – I verified that the LEO1, LEO2 and VSAT VLANs were forwarding between the DMA switches and identified three ports for laptop testing. We still needed site confirmation on port and SFP availability and confirmation from Marlink on the LEO2 handoff.
-* Voice and radio – I confirmed the Trion firewall was dropping SIP traffic from SBC1 to SmartPTT on UDP 5060. I reviewed Kartik’s firewall workbook, asked for the missing RTP media port details and sent it to Toby for review. I also confirmed the two SBC IPs for the equipment list. The MediaPack IP and installation were still pending.
-* Defender firewall change – I raised CHG0113111, updated the workbook with the Defender cloud destinations and linked the service request. The change was still under review at the end of the week.
-* Wireless – I verified both mobility tunnels were up. We still needed an on-site device to confirm it could connect to WirelessStaff.
-* WAN MTU – I checked Trion WAN Router 1 and confirmed the WAN interface IP MTU was 1440 bytes. All SD-WAN tunnels shown on the router reported 1378 bytes.
-* Perth lab phone testing – I followed up on the phone registration issue. The retest was waiting on the Stream firewall change.
 
 
 
