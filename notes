@@ -2,7 +2,7 @@
 work notes 
 
 
-Hi Hussein and Roger, Nitin suggested I reach out to you for approval on CHG0113111, the Trion Defender EDR firewall change. The peer review is recorded, and the updated implementation plan and v3 workbook are on the change record. Could you review it for approval in ServiceNow?
+src:10.61.20.36 AND dst:10.61.28.68 AND port:6100
 
 
 
