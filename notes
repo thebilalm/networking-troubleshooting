@@ -1,7 +1,7 @@
 
 work notes 
 
-
+(addr.src in 10.81.175.85) and (addr.dst in 10.81.174.135) and (port.dst eq 5060)
 src:10.61.20.36 AND dst:10.61.28.68 AND port:6100
 
 (addr.dst in 10.81.175.85) or (addr.dst in 10.81.175.86)
