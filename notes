@@ -60,6 +60,7 @@ Requested implementation start is January 4, pending approval. SmartPTT testing 
 Please review the SmartPTT rules attached to CHG0113307, including the SBC address scope, SIP and RTP flows, and firewall push targets.
 Implement the SmartPTT firewall rules per CHG0113307 during the approved change window. Validate SIP signaling and two-way audio with Kartik and Tan, and record the results in the change.
 The proposed January 4 start falls within the change freeze. Requesting a freeze exception to support SmartPTT testing tentatively planned for January 6. Implementation is pending change approval and explicit approval to proceed during the freeze.
+Quick SmartPTT update. I’ve submitted CHG0113307 for approval. We’re targeting January 4 for implementation, pending freeze exception approval. Testing is tentatively planned for January 6, and I’ll confirm the timing once the change window is approved.
 
 ---------
 
