@@ -55,6 +55,8 @@ Schedule, Conflicts, and Notes
 * Conflicts: Click Check Conflicts once the firewall CI and planned start and end are filled. Those are the three inputs the warning is asking for. 
 * Notes: Add a work note that Kartik confirmed .85 remains the SBC service IP and that the firewall scope is for peer review. Use the CAB tab when your workflow calls for it.
 
+Requested implementation start is January 4, pending approval. SmartPTT testing is tentatively planned for January 6.
+
 ---------
 
 
