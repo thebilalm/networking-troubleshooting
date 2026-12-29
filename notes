@@ -57,6 +57,8 @@ Schedule, Conflicts, and Notes
 
 Requested implementation start is January 4, pending approval. SmartPTT testing is tentatively planned for January 6.
 
+Please review the SmartPTT rules attached to CHG0113307, including the SBC address scope, SIP and RTP flows, and firewall push targets.
+
 ---------
 
 
