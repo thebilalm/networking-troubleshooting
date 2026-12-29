@@ -8,6 +8,63 @@ src:10.61.20.36 AND dst:10.61.28.68 AND port:6100
 
 
 
+
+---------
+Short description
+
+Trion FPU – Enable voice connectivity between SmartPTT and the SBC
+
+Description
+
+Add security policies on the Trion IT edge firewall for SIP signaling and RTP audio between the AudioCodes SBC on VLAN 606 and SmartPTT on VLAN 842. The SBC service IP is 10.81.175.85 and the SmartPTT server is 10.81.174.135. The change covers the four UDP flows in the SmartPTT tab of the attached firewall sheet.
+
+Planning tab
+
+Justification
+
+Required to bring up the SmartPTT SIP trunk and test calls with two-way audio. Trion firewall logs confirm that UDP 5060 from the SBC to SmartPTT is currently denied by policy.
+
+Implementation plan
+
+1. Review the current Trion IT edge policy, capture the pre-change rule configuration, and verify the target firewall devices and zones.
+2. Confirm the SBC address scope during peer review. The workbook shows 10.81.175.85/28, which matches the 10.81.175.80/28 subnet in a firewall rule. Record the agreed scope in the change.
+3. Stage the agreed SmartPTT rules between zones Z-TR-AV-UC and Z-TR-TSI-RADIO. Allow SIP to destination UDP 5060 in both directions. For RTP, use SBC source UDP 10000–19999 to SmartPTT destination UDP 18650–18950, and SmartPTT source UDP 18650–18950 to SBC destination UDP 10000–19999.
+4. Preview and validate the policy changes and push scope. During the approved window, commit and push to the Trion IT edge firewalls. Verify the push succeeds, then begin testing with the voice and radio teams.
+
+Panorama supports limiting preview, validation, and push to the relevant configuration scope. 
+
+Risk and impact analysis
+
+No planned outage is expected. An incorrect address scope, port range, zone, or rule position could block signaling or audio, or permit unintended traffic. Peer review the rule scope and order, validate the push, and monitor traffic during testing.
+
+Backout plan
+
+If the change causes unexpected traffic impact or fails validation and cannot be corrected within the window, stop testing and notify the change team. Disable or remove the SmartPTT rules introduced by this change, validate and push the rollback to the same firewalls, then confirm the prior policy is restored and existing voice services are functioning.
+
+Test plan
+
+Bilal verifies that SIP and RTP traffic hits the intended firewall rules. Kartik confirms the trunk comes up, then Kartik and Tan place test calls in both directions and confirm two-way audio. Record the test times, firewall log results, and call results in the change.
+
+Communication plan
+
+Notify Tracy, Toby, Kartik, and the radio team when the window is confirmed. Coordinate the start, retest, and results in Teams. Notify the same group promptly if the change is delayed or rolled back.
+
+Schedule, Conflicts, and Notes
+
+* Schedule: Enter the agreed planned start and end, plus the test window if confirmed. Actual dates and closure fields are for implementation and closeout.
+* Conflicts: Click Check Conflicts once the firewall CI and planned start and end are filled. Those are the three inputs the warning is asking for. 
+* Notes: Add a work note that Kartik confirmed .85 remains the SBC service IP and that the firewall scope is for peer review. Use the CAB tab when your workflow calls for it.
+
+---------
+
+
+
+
+
+
+
+
+
 Implementation plan — Replace the old FQDN and address-group steps with this:
 
 In Panorama device group DG-US-TRI-NE-01, create the custom URL category URL-TRI-DEFENDER-EDR using the four entries in the v3 workbook. Add security pre-rule SECR-ALLOW-TRI-DEFENDER-EDR for outbound TCP 443 from 10.81.167.0/24, using APG-DEFENDER-APPS and the custom URL category as rule match criteria. Preview and validate the policy, then commit and push to the Trion IT firewall pair during the approved window. Verify the rule match and have Rakesh rerun the Defender Client Analyzer.
