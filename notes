@@ -8,6 +8,35 @@ src:10.61.20.36 AND dst:10.61.28.68 AND port:6100
 
 
 
+---------
+Short description
+Trion – Add Korea Starlink public IP or subnet to the SWG firewall for SD-WAN connectivity
+
+Description
+Add the Marlink-confirmed Korea Starlink public IP or subnet to Grp_SDWAN_vEdge_Public_All, the destination address group used by SDWAN_DC_vEdge_to_Remote_VEdge_all. This will allow the Houston DC vEdge to reach the Trion vEdge over the Korea Starlink link. The exact IP or subnet is pending confirmation from Marlink.
+
+Implementation plan
+Confirm the IP or subnet with Marlink and check where the address group is referenced. In Stream Panorama, add the confirmed address object to Grp_SDWAN_vEdge_Public_All. Record the change number in the rule comment, review the configuration changes, then commit and push to the target SWG firewalls during the approved window.
+
+Test plan
+Once the Korea Starlink link is available, verify that traffic to the confirmed address matches SDWAN_DC_vEdge_to_Remote_VEdge_all with action Allow. Confirm with the SD-WAN team that the Trion tunnel comes up over Starlink.
+
+Backout plan
+Remove the Korea Starlink entry added by this change from Grp_SDWAN_vEdge_Public_All, then commit and push to the same firewalls.
+
+Use CHG0102777 and CHG0099304 as references. The IP ranges in CHG0099304 belong to the DU7 change, so leave those out of the Trion draft.
+
+
+---------
+
+
+
+
+
+
+
+
+
 
 ---------
 Short description
