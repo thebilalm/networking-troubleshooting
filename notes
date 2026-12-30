@@ -25,7 +25,14 @@ Backout plan
 Remove the Korea Starlink entry added by this change from Grp_SDWAN_vEdge_Public_All, then commit and push to the same firewalls.
 
 Use CHG0102777 and CHG0099304 as references. The IP ranges in CHG0099304 belong to the DU7 change, so leave those out of the Trion draft.
+Justification
+The Trion project needs to establish and test SD-WAN connectivity between the Houston data center and the FPU over the Korea Starlink link. Adding the public IP or subnet confirmed by Marlink will allow the existing SWG rule to match traffic to that endpoint.
 
+Risk and impact analysis
+No outage is expected for existing connections. An incorrect prefix could prevent the Trion tunnel from establishing or allow traffic to a broader range than intended. Confirm the exact IP or subnet with Marlink and review all rules that reference the address group before pushing the change.
+
+Communication plan
+The change owner will update Tracy and the SD-WAN team via Teams when implementation starts and after testing. Any delay, failed test, or rollback will be reported in the same thread.
 
 ---------
 
