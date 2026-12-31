@@ -7,7 +7,7 @@ src:10.61.20.36 AND dst:10.61.28.68 AND port:6100
 (addr.dst in 10.81.175.85) or (addr.dst in 10.81.175.86)
 
 
-Use these files as my working instructions and project history through December 31. First, give me a 30-second update I can say to Tracy. Then check the latest records you can access for my three firewall changes, VLAN 811, and my SolarWinds and Micetro requests. Tell me what changed, who owes the next action and what I need to do today. Finally, check Sent Items and Teams for the weekly recaps I actually delivered, and give me the dates and links.
+ suggested connecting the laptop below the core for the LEO1-to-LEO2 failover test. I told her I’d confirm which client VLAN, switch, and port she can use. We’d already identified Gi1/0/2 on DMA02 for testing each link individually. I then checked VLAN 200 on the core and traced its default route through VLAN 950 to Edge FW1. I haven’t confirmed whether traffic from VLAN 200 uses LEO1 with LEO2 as backup, or which access port Tracy should use. Here are the core outputs. What should I confirm with the WAN team before I give Tracy a port?
 ---------
 Short description
 Trion – Add Korea Starlink public IP or subnet to the SWG firewall for SD-WAN connectivity
